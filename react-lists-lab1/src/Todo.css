@@ -1,0 +1,13 @@
+.todo {
+  background-color: #fff0f6;
+  border: 1px solid #fcc2d7;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+.todo-task {
+  font-size: 1.2rem;
+  margin: 0;
+  color: #a61e4d;
+}

@@ -1,0 +1,13 @@
+.country {
+  background-color: #e6fcf5;
+  border: 1px solid #96f2d7;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+.country-name {
+  font-size: 1.2rem;
+  margin: 0;
+  color: #087f5b;
+}
